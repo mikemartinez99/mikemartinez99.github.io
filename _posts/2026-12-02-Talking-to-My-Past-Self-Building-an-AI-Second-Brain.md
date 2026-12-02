@@ -1,6 +1,6 @@
 ---
 title: "Talking to My Past Self: Building an AI Second Brain"
-date: 2026-12-03
+date: 2026-12-02
 categories: [AI]
 tags: [AI]
 ---
